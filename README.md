@@ -1,16 +1,91 @@
-# React + Vite
+# Meezak HR – Human Resource Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Meezak HR is a web-based Human Resource Management System built to simplify and organise everyday HR operations.
 
-Currently, two official plugins are available:
+The application provides a centralised platform where HR administrators can manage employee information and HR activities, while employees can access self-service features through their own accounts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+### HR Administrator
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- HR dashboard and workforce overview
+- Employee management
+- Department management
+- Attendance management
+- Biometric attendance record import
+- Attendance reports
+- Leave application review and approval
+- Leave calendar and public holiday management
+- Payroll management
+- Task and activity management
+- Application settings
 
-## Expanding the ESLint configuration
+### Employee Self-Service
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Employee dashboard
+- Online leave applications
+- Leave information and status tracking
+- Payslip access
+- Profile management
+- Help and support
+
+## Technologies Used
+
+- React
+- JavaScript
+- Vite
+- CSS Modules
+- React Router DOM
+- Browser Local Storage
+
+## Getting Started
+
+To run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/adenijiadedolapo9-dot/meezak-hr.git
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd meezak-hr
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Project Purpose
+
+Meezak HR was developed to demonstrate how technology can improve HR administration, reduce manual processes and provide employees with convenient access to essential HR services.
+
+The project demonstrates practical frontend development, component-based architecture, application routing, state management and role-based user interfaces.
+
+## Future Improvements
+
+- Secure backend and database integration
+- Authentication and access control
+- Direct integration with biometric attendance machines
+- Automated payroll processing
+- Deployment for real-world organisational use
+
+## Developer
+
+**Developed by:** Adeniji Adedolapo
+
+**GitHub:** https://github.com/adenijiadedolapo9-dot
+
+**Project Repository:** https://github.com/adenijiadedolapo9-dot/meezak-hr
