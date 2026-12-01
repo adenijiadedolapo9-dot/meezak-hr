@@ -1,0 +1,138 @@
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6fb;
+  padding: 25px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #2563eb;
+  margin-bottom: 35px;
+}
+
+.logo span {
+  color: #252525;
+}
+
+.heading {
+  margin-bottom: 28px;
+}
+
+.heading h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  color: #252525;
+}
+
+.heading p {
+  font-size: 14px;
+  color: #888;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #2563eb;
+}
+
+.loginButton {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.loginButton:hover {
+  background: #1d4ed8;
+}
+
+.footer {
+  text-align: center;
+  color: #999;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 500px) {
+  .loginCard {
+    padding: 28px 22px;
+  }
+}
+
+
+.errorMessage {
+  color: #d13c3c;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.successMessage {
+  color: #16834b;
+  background: #e7f8ef;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.registerLink {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 22px;
+}
+
+.registerLink a {
+  color: #5145e5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.registerLink a:hover {
+  text-decoration: underline;
+}

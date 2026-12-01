@@ -1,0 +1,138 @@
+.registerPage {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: #f5f6fb;
+}
+
+.registerCard {
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 35px rgba(30, 35, 70, 0.07);
+}
+
+.logo {
+  text-align: center;
+  font-size: 27px;
+  font-weight: 800;
+  color: #202638;
+  margin-bottom: 35px;
+}
+
+.logo span {
+  color: #5145e5;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  color: #202638;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.heading p {
+  color: #858595;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.field label {
+  color: #383d50;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dedee8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  color: #333;
+}
+
+.field input:focus {
+  border-color: #5145e5;
+}
+
+.field input::placeholder {
+  color: #aaa;
+}
+
+.error {
+  color: #d13c3c;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.registerButton {
+  width: 100%;
+  padding: 15px;
+  background: #5145e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.registerButton:hover {
+  background: #4035c9;
+}
+
+.loginLink {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.loginLink a {
+  color: #5145e5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.loginLink a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+@media (max-width: 500px) {
+  .registerCard {
+    padding: 28px 20px;
+  }
+
+  .heading h1 {
+    font-size: 22px;
+  }
+}

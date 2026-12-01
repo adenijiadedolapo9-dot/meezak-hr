@@ -1,0 +1,149 @@
+.payslips {
+  width: 100%;
+}
+
+.heading {
+  margin-bottom: 28px;
+}
+
+.heading h1 {
+  font-size: 28px;
+  color: #202124;
+  margin-bottom: 8px;
+}
+
+.heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.employeeCard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.employeeCard span {
+  display: block;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.employeeCard h3 {
+  color: #252525;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.recordsCard {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.recordsHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.recordsHeading h2 {
+  font-size: 19px;
+  color: #252525;
+  margin-bottom: 6px;
+}
+
+.recordsHeading p {
+  font-size: 13px;
+  color: #888;
+}
+
+.recordsHeading > span {
+  font-size: 13px;
+  color: #2457c5;
+  font-weight: 600;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tableWrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.tableWrapper th,
+.tableWrapper td {
+  padding: 16px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.tableWrapper th {
+  color: #777;
+  font-weight: 600;
+  background: #fafafa;
+}
+
+.netSalary {
+  color: #168344;
+  font-weight: 700;
+}
+
+.paymentStatus {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.paid {
+  background: #e6f6ec;
+  color: #168344;
+}
+
+.pending {
+  background: #fff3d6;
+  color: #a66a00;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.emptyState h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.emptyState p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .employeeCard {
+    grid-template-columns: 1fr;
+  }
+
+  .recordsCard {
+    padding: 16px;
+  }
+}

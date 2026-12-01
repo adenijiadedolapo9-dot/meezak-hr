@@ -1,0 +1,347 @@
+.tasksPage {
+  padding: 35px;
+}
+
+.heading {
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  font-size: 26px;
+  color: #202638;
+  margin: 0 0 10px;
+}
+
+.heading p {
+  color: #858b9c;
+  font-size: 14px;
+}
+
+.taskSummary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.taskSummary > div {
+  background: white;
+  padding: 25px;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+}
+
+.taskSummary p {
+  color: #858b9c;
+  font-size: 14px;
+}
+
+.taskSummary h2 {
+  color: #202638;
+  font-size: 28px;
+}
+
+.taskSection {
+  margin-top: 40px;
+}
+
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sectionHeading h2 {
+  color: #202638;
+  font-size: 20px;
+}
+
+.sectionHeading button {
+  background: #7667f8;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.taskForm {
+  background: white;
+  padding: 25px;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.taskForm label {
+  color: #202638;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.taskForm input,
+.taskForm select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+}
+
+.taskForm input:focus,
+.taskForm select:focus {
+  border-color: #7667f8;
+}
+
+.taskForm button {
+  background: #7667f8;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.taskCard {
+  display: grid;
+  grid-template-columns: 2fr 0.7fr 0.9fr 1fr;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 22px;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+}
+
+.taskCard h3 {
+  color: #202638;
+  font-size: 15px;
+  margin: 0 0 7px;
+}
+
+.taskCard p {
+  color: #858b9c;
+  font-size: 13px;
+  margin: 0;
+}
+
+.taskCard span {
+  font-size: 12px;
+  background: #f0efff;
+  color: #7667f8;
+  padding: 7px 10px;
+  border-radius: 20px;
+  width: fit-content;
+}
+
+@media (max-width: 900px) {
+  .taskSummary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .taskCard {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .tasksPage {
+    padding: 20px;
+  }
+
+  .taskSummary {
+    grid-template-columns: 1fr;
+  }
+
+  .taskCard {
+    grid-template-columns: 1fr;
+  }
+}
+
+.deleteButton {
+  background: #fff0f0;
+  color: #e04444;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  width: fit-content;
+}
+
+.deleteButton:hover {
+  background: #ffe0e0;
+}
+
+.taskCard button {
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-right: 8px;
+}
+
+.taskCard button:first-child {
+  background: #f0efff;
+  color: #7667f8;
+}
+
+.taskCard button:first-child:hover {
+  background: #e2dfff;
+}
+
+.deleteButton {
+  background: #fff0f0;
+  color: #e04444;
+}
+
+.deleteButton:hover {
+  background: #ffe0e0;
+}
+
+.taskForm button {
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.taskForm button[type="submit"] {
+  background: #7667f8;
+  color: white;
+}
+
+.taskForm button[type="button"] {
+  background: #eeeeee;
+  color: #333333;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.filters select {
+  padding: 11px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filters button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f0ff;
+  color: #7667f8;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.taskSearch {
+  margin: 20px 0 12px;
+}
+
+.taskSearch input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.taskSearch input:focus {
+  border-color: #7667f8;
+}
+
+.dueSummary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.dueSummary > div {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eeeeee;
+}
+
+.dueSummary p {
+  margin: 0 0 10px;
+  color: #888888;
+  font-size: 14px;
+}
+
+.dueSummary h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.dueInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.dueInfo p {
+  margin: 0;
+}
+
+.dueBadge {
+  display: inline-block;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.overdue {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.dueToday {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.upcoming {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.completedDue {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+@media (max-width: 600px) {
+  .dueSummary {
+    grid-template-columns: 1fr;
+  }
+}

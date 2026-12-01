@@ -1,0 +1,315 @@
+.employeeLeave {
+  padding: 30px;
+  color: #252525;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.heading p,
+.tableHeading p {
+  color: #888;
+  font-size: 14px;
+}
+
+.applyButton,
+.submitButton {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.applyButton:hover,
+.submitButton:hover {
+  background: #1d4ed8;
+}
+
+.applyButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.employeeSelect {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+}
+
+.employeeSelect label,
+.field label,
+.fieldFull label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.employeeSelect select,
+.field input,
+.field select,
+.fieldFull textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+}
+
+.employeeSelect select:focus,
+.field input:focus,
+.field select:focus,
+.fieldFull textarea:focus {
+  border-color: #2563eb;
+}
+
+.form,
+.tableCard {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 25px;
+}
+
+.form h2,
+.tableHeading h2 {
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.field,
+.fieldFull {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldFull {
+  grid-column: 1 / -1;
+}
+
+.fieldFull textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.submitButton {
+  margin-top: 20px;
+}
+
+.tableHeading {
+  margin-bottom: 20px;
+}
+
+.tableHeading h2 {
+  margin-bottom: 7px;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tableWrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 0;
+  table-layout: fixed;
+}
+
+.tableWrapper th,
+.tableWrapper td {
+  padding: 15px 8px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 12px;
+  overflow-wrap: break-word;
+}
+
+.tableWrapper th:nth-child(1),
+.tableWrapper td:nth-child(1) {
+  width: 19%;
+}
+
+.tableWrapper th:nth-child(2),
+.tableWrapper td:nth-child(2),
+.tableWrapper th:nth-child(3),
+.tableWrapper td:nth-child(3) {
+  width: 17%;
+}
+
+.tableWrapper th:nth-child(4),
+.tableWrapper td:nth-child(4) {
+  width: 29%;
+}
+
+.tableWrapper th:nth-child(5),
+.tableWrapper td:nth-child(5) {
+  width: 18%;
+  white-space: nowrap;
+}
+
+.tableWrapper th {
+  color: #777;
+  background: #fafafa;
+  font-weight: 600;
+}
+
+.pending,
+.approved,
+.rejected {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pending {
+  color: #b7791f;
+  background: #fff4d6;
+}
+
+.approved {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.rejected {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 45px 20px;
+  color: #888;
+}
+
+.emptyState h3 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .employeeLeave {
+    padding: 18px;
+  }
+
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .fieldFull {
+    grid-column: auto;
+  }
+}
+
+.balanceSection {
+  margin-bottom: 25px;
+}
+
+.balanceHeading {
+  margin-bottom: 18px;
+}
+
+.balanceHeading h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.balanceHeading p {
+  color: #888;
+  font-size: 13px;
+}
+
+.balanceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.balanceCard {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.balanceCard > span {
+  color: #777;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.balanceCard h3 {
+  font-size: 30px;
+  margin: 14px 0;
+  color: #2563eb;
+}
+
+.balanceCard h3 small {
+  font-size: 13px;
+  font-weight: 500;
+  color: #888;
+}
+
+.balanceDetails {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #777;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.progressTrack {
+  height: 7px;
+  background: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  .balanceGrid {
+    grid-template-columns: 1fr;
+  }
+}

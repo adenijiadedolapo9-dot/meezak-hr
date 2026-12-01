@@ -1,0 +1,525 @@
+.calendarPage {
+  width: 100%;
+  padding: 35px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.heading h1 {
+  color: #202638;
+  font-size: 26px;
+  margin: 0 0 8px;
+}
+
+.heading p {
+  color: #667085;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Summary cards */
+
+.summaryCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.summaryCard {
+  background: #ffffff;
+  padding: 22px;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(20, 30, 50, 0.04);
+}
+
+.summaryCard span {
+  display: block;
+  color: #667085;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.summaryCard h2 {
+  color: #202638;
+  font-size: 28px;
+  margin: 0;
+}
+
+/* Filters */
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filterGroup label {
+  color: #344054;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filterGroup select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #d9deea;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #344054;
+  font-size: 13px;
+  outline: none;
+}
+
+.filterGroup select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.filterActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filterActions p {
+  color: #667085;
+  font-size: 12px;
+  margin: 0;
+}
+
+.resetButton {
+  padding: 10px 18px;
+  border: 1px solid #d9deea;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #344054;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.resetButton:hover {
+  background: #f3f5f9;
+  border-color: #aab2c3;
+}
+
+/* Calendar */
+
+.calendarContainer {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(20, 30, 50, 0.04);
+}
+
+.calendarToolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.calendarToolbar h2 {
+  color: #202638;
+  font-size: 20px;
+  margin: 0;
+}
+
+.calendarControls {
+  display: flex;
+  gap: 8px;
+}
+
+.calendarControls button {
+  padding: 9px 14px;
+  border: 1px solid #d9deea;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #344054;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.calendarControls button:hover {
+  background: #f3f5f9;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #667085;
+  font-size: 12px;
+}
+
+.legend i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.approvedDot {
+  background: #16a36a;
+}
+
+.pendingDot {
+  background: #e9a23b;
+}
+
+.rejectedDot {
+  background: #e05252;
+}
+
+.holidayDot {
+  background: #e9a23b;
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-top: 1px solid #e8eaf0;
+  border-left: 1px solid #e8eaf0;
+}
+
+.weekDay {
+  padding: 13px 5px;
+  background: #f8f9fc;
+  color: #667085;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  border-right: 1px solid #e8eaf0;
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.calendarDay {
+  min-width: 0;
+  min-height: 125px;
+  padding: 9px;
+  background: #ffffff;
+  border-right: 1px solid #e8eaf0;
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.dateNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  margin-bottom: 7px;
+  color: #344054;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.today .dateNumber {
+  background: #344cdb;
+  color: #ffffff;
+  border-radius: 50%;
+}
+
+.otherMonth {
+  background: #fafbfc;
+}
+
+.otherMonth .dateNumber {
+  color: #b8bfcc;
+}
+
+/* Public holidays */
+
+.holidayItem {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px 6px;
+  background: #fff0d9;
+  color: #a65b00;
+  border-left: 3px solid #e9a23b;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* Leave items */
+
+.dayLeaves {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.leaveItem {
+  display: block;
+  width: 100%;
+  padding: 6px;
+  border: none;
+  border-left: 3px solid transparent;
+  border-radius: 4px;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.approved {
+  background: #e5f7ee;
+  color: #087443;
+  border-left-color: #16a36a;
+}
+
+.pending {
+  background: #fff4df;
+  color: #a65b00;
+  border-left-color: #e9a23b;
+}
+
+.rejected {
+  background: #fdeaea;
+  color: #b42318;
+  border-left-color: #e05252;
+}
+
+.leaveItem:hover {
+  filter: brightness(0.96);
+}
+
+.noResults {
+  padding: 25px;
+  margin-top: 15px;
+  background: #f8f9fc;
+  border-radius: 8px;
+  color: #667085;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Leave details modal */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(16, 24, 40, 0.55);
+}
+
+.detailsModal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.modalHeader h2 {
+  margin: 0;
+  color: #202638;
+  font-size: 20px;
+}
+
+.closeButton {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 7px;
+  background: #f2f4f7;
+  color: #344054;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.detailsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.detailItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.detailItem span,
+.reasonSection span {
+  color: #667085;
+  font-size: 13px;
+}
+
+.detailItem strong {
+  color: #202638;
+  font-size: 13px;
+  text-align: right;
+}
+
+.statusApproved {
+  color: #087443 !important;
+}
+
+.statusPending {
+  color: #a65b00 !important;
+}
+
+.statusRejected {
+  color: #b42318 !important;
+}
+
+.reasonSection {
+  padding: 15px;
+  background: #f8f9fc;
+  border-radius: 8px;
+}
+
+.reasonSection p {
+  margin: 8px 0 0;
+  color: #344054;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.doneButton {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #344cdb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.doneButton:hover {
+  background: #263bb5;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .calendarPage {
+    padding: 25px;
+  }
+
+  .calendarDay {
+    min-height: 110px;
+    padding: 6px;
+  }
+
+  .leaveItem {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 700px) {
+  .summaryCards {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .calendarContainer {
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  .calendarGrid {
+    min-width: 650px;
+  }
+
+  .calendarToolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .calendarControls {
+    flex-wrap: wrap;
+  }
+
+  .filterActions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .calendarPage {
+    padding: 15px;
+  }
+
+  .detailsModal {
+    padding: 18px;
+  }
+}
+
+.overlapWarning {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 5px 6px;
+  background: #fdeaea;
+  color: #b42318;
+  border-left: 3px solid #e05252;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}

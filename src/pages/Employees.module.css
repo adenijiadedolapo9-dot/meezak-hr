@@ -1,0 +1,303 @@
+.employees {
+  padding: 25px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.heading p {
+  margin: 0;
+  color: #888888;
+  font-size: 14px;
+}
+
+.heading button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #7667f8;
+  color: white;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.statCard {
+  padding: 22px;
+  background: white;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+}
+
+.statCard p {
+  margin: 0 0 12px;
+  color: #888888;
+  font-size: 14px;
+}
+
+.statCard h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.employeeSection {
+  padding: 24px;
+  background: white;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+}
+
+.employeeSection h2 {
+  margin: 0 0 20px;
+  font-size: 19px;
+}
+
+.employeeList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.employeeCard {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f0ff;
+  color: #7667f8;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+.employeeInfo {
+  flex: 1;
+}
+
+.employeeInfo h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.employeeInfo p,
+.employeeRole p {
+  margin: 0;
+  font-size: 12px;
+  color: #888888;
+}
+
+.employeeRole {
+  flex: 1;
+}
+
+.employeeRole span {
+  font-size: 12px;
+  color: #888888;
+}
+
+.active,
+.inactive {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.inactive {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+@media (max-width: 650px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .employeeCard {
+    flex-wrap: wrap;
+  }
+
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.employeeForm {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 25px;
+}
+
+.employeeForm h2 {
+  margin: 0 0 20px;
+  font-size: 19px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.formGrid input,
+.formGrid select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+.formGrid input:focus,
+.formGrid select:focus {
+  border-color: #7667f8;
+}
+
+.formActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.formActions button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #7667f8;
+  color: white;
+}
+
+.formActions button:last-child {
+  background: #eeeeee;
+  color: #333333;
+}
+
+.formError {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.employeeActions {
+  display: flex;
+  gap: 8px;
+}
+
+.employeeActions button {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #f1f0ff;
+  color: #7667f8;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.employeeActions button:last-child {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+@media (max-width: 650px) {
+  .employeeActions {
+    width: 100%;
+  }
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  background: white;
+  font-size: 13px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #7667f8;
+}
+
+@media (max-width: 650px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statusActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.statusActions button {
+  padding: 6px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  color: #555555;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.statusActions button:hover {
+  background: #f5f5f5;
+}
+
+@media (max-width: 650px) {
+  .statusActions {
+    width: 100%;
+  }
+}

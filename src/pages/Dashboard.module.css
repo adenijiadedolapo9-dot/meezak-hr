@@ -1,0 +1,395 @@
+.dashboard {
+  padding: 35px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.heading {
+  margin-bottom: 30px;
+}
+
+.heading h1 {
+  font-size: 26px;
+  color: #202638;
+  margin: 0 0 10px;
+}
+
+.heading p {
+  color: #858b9c;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Dashboard Statistics */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.statCard {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #eeeeee;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.statCard p {
+  color: #858b9c;
+  font-size: 14px;
+  margin: 0 0 15px;
+}
+
+.statCard h2 {
+  color: #202638;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.statCard small {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* Progress Bar */
+
+.progressBar {
+  height: 7px;
+  background: #eeeef5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #7667f8;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* Sections */
+
+.projectsSection {
+  margin-top: 45px;
+}
+
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.sectionHeading h2 {
+  font-size: 20px;
+  color: #202638;
+  margin: 0;
+}
+
+.sectionHeading button {
+  background: #7667f8;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.sectionHeading button:hover {
+  background: #6252e8;
+}
+
+/* Task Status Summary */
+
+.projectsSection .statsGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.projectsSection .statCard {
+  min-height: 125px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.projectsSection .statCard:nth-child(1) {
+  border-top: 4px solid #7667f8;
+}
+
+.projectsSection .statCard:nth-child(2) {
+  border-top: 4px solid #f59e0b;
+}
+
+.projectsSection .statCard:nth-child(3) {
+  border-top: 4px solid #3b82f6;
+}
+
+.projectsSection .statCard:nth-child(4) {
+  border-top: 4px solid #22c55e;
+}
+
+/* Projects */
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.projectCard {
+  background: white;
+  padding: 22px;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.projectTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.projectTop h3 {
+  font-size: 16px;
+  color: #202638;
+  margin: 0;
+}
+
+.projectTop span {
+  font-size: 11px;
+  color: #7667f8;
+  background: #f0efff;
+  padding: 6px 9px;
+  border-radius: 20px;
+}
+
+.description {
+  font-size: 13px;
+  color: #858b9c;
+  margin: 15px 0 25px;
+}
+
+.progressInfo {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #858b9c;
+  margin-bottom: 10px;
+}
+
+.progressInfo strong {
+  color: #202638;
+}
+
+.taskCount {
+  color: #858b9c;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* Project Form */
+
+.projectForm {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  border: 1px solid #eeeeee;
+}
+
+.projectForm input {
+  padding: 13px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.projectForm input:focus {
+  border-color: #7667f8;
+}
+
+.projectForm button {
+  background: #7667f8;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.projectForm button:hover {
+  background: #6252e8;
+}
+
+/* Project Actions */
+
+.projectActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.projectActions button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.projectActions button:first-child {
+  background: #7667f8;
+  color: white;
+}
+
+.projectActions button:last-child {
+  background: #ffe8e8;
+  color: #dc2626;
+}
+
+/* Upcoming Deadlines */
+
+.deadlinesSection {
+  margin-top: 30px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+}
+
+.deadlineList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.deadlineCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.deadlineInfo h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #202638;
+}
+
+.deadlineInfo p {
+  margin: 0;
+  color: #888888;
+  font-size: 13px;
+}
+
+.deadlineMeta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.priorityBadge {
+  padding: 6px 10px;
+  background: #f1f0ff;
+  color: #7667f8;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .statsGrid,
+  .projectsSection .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projectsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 20px 15px;
+  }
+
+  .heading h1 {
+    font-size: 22px;
+  }
+
+  .statsGrid,
+  .projectsSection .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .statCard {
+    padding: 16px;
+  }
+
+  .statCard h2 {
+    font-size: 24px;
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .deadlineCard {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .deadlineMeta {
+    flex-wrap: wrap;
+  }
+
+  .deadlinesSection {
+    padding: 16px;
+  }
+
+  .projectActions {
+    flex-wrap: wrap;
+  }
+}
