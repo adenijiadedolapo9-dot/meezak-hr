@@ -68,6 +68,45 @@ To run the project locally:
 
 5. Open the local URL displayed in your terminal.
 
+## Technologies Used
+
+- React
+- JavaScript
+- Vite
+- CSS Modules
+- React Router DOM
+- Browser Local Storage
+
+## Getting Started
+
+...
+
+## Application Screenshots
+
+### HR Dashboard
+
+![Meezak HR Dashboard](screenshots/dashboard.png)
+
+### Employee Management
+
+![Employee Management](screenshots/employees.png)
+
+### Attendance Management
+
+![Attendance Management](screenshots/attendance.png)
+
+### Leave Management
+
+![Leave Management](screenshots/leave.png)
+
+### Employee Dashboard
+
+![Employee Dashboard](screenshots/employee-dashboard.png)
+
+## Project Purpose
+
+...
+
 ## Project Purpose
 
 Meezak HR was developed to demonstrate how technology can improve HR administration, reduce manual processes and provide employees with convenient access to essential HR services.
