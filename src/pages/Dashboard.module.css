@@ -20,7 +20,7 @@
   margin: 0;
 }
 
-/* Dashboard Statistics */
+
 
 .statsGrid {
   display: grid;
@@ -62,7 +62,7 @@
   font-size: 12px;
 }
 
-/* Progress Bar */
+
 
 .progressBar {
   height: 7px;
@@ -78,7 +78,7 @@
   transition: width 0.4s ease;
 }
 
-/* Sections */
+
 
 .projectsSection {
   margin-top: 45px;
@@ -112,7 +112,7 @@
   background: #6252e8;
 }
 
-/* Task Status Summary */
+
 
 .projectsSection .statsGrid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -141,7 +141,7 @@
   border-top: 4px solid #22c55e;
 }
 
-/* Projects */
+
 
 .projectsGrid {
   display: grid;
@@ -209,7 +209,7 @@
   margin-top: 15px;
 }
 
-/* Project Form */
+
 
 .projectForm {
   background: #ffffff;
@@ -248,7 +248,7 @@
   background: #6252e8;
 }
 
-/* Project Actions */
+
 
 .projectActions {
   display: flex;
@@ -274,7 +274,7 @@
   color: #dc2626;
 }
 
-/* Upcoming Deadlines */
+
 
 .deadlinesSection {
   margin-top: 30px;
@@ -329,7 +329,7 @@
   font-weight: 600;
 }
 
-/* Tablet */
+
 
 @media (max-width: 1000px) {
   .statsGrid,
@@ -342,7 +342,7 @@
   }
 }
 
-/* Mobile */
+
 
 @media (max-width: 600px) {
   .dashboard {
